@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gigfinder
+    username: postgres
+    password: vaibhav23
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+flyway:
+  enabled: true
+  validate-on-migrate: false
+  ignore-migration-patterns: "*:ignored"
+
+server:
+  port: 8080
